@@ -55,6 +55,9 @@ const getDefaultSlug = () =>
   findVariation(DEFAULT_TOOLBAR)?.slug || variations[0]?.slug || "original";
 
 const readSlugFromUrl = () => {
+  if (!import.meta.env.DEV) {
+    return getDefaultSlug();
+  }
   const params = new URLSearchParams(window.location.search);
   return findVariation(params.get("toolbar"))?.slug || getDefaultSlug();
 };
@@ -165,16 +168,16 @@ const isTypingTarget = (target: EventTarget | null) => {
 };
 
 /**
- * The lab switcher: a small pill that appears when there's more than one
- * variation. [ and ] switch too. Add ?lab=0 to the URL to hide it.
+ * The dev-only lab switcher. Opt in with ?lab=1; [ and ] switch variations.
  */
 export const ToolbarLab = () => {
   const slug = useCurrentSlug();
   const [isListOpen, setIsListOpen] = useState(false);
   const pillRef = useRef<HTMLDivElement>(null);
-  const isHidden =
-    new URLSearchParams(window.location.search).get("lab") === "0";
-  const isEnabled = variations.length > 1 && !isHidden;
+  const isEnabled =
+    import.meta.env.DEV &&
+    variations.length > 1 &&
+    new URLSearchParams(window.location.search).get("lab") === "1";
 
   useEffect(() => {
     if (!isEnabled) {
