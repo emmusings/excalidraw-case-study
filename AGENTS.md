@@ -55,7 +55,7 @@ Each variation is one file: `src/workshop/toolbars/<slug>.tsx`. The slug is the 
 - `src/workshop/toolbars/original.tsx` is Excalidraw's toolbar. Copy it as a starting point, or build your own buttons from `tools`.
 - Put styles in `src/workshop/toolbars/<slug>.css`, import it from your file, and scope every rule under a class named after the slug (like `.toolbar-playful`) so variations don't affect each other.
 - **Only add your own files:** `src/workshop/toolbars/<slug>.tsx`, an optional `<slug>.css` next to it, and the screenshot `review/shots/<slug>.png`. In a variation branch, don't edit `src/workshop/index.tsx`, `types.ts`, `default-toolbar.ts`, `review/review.json`, other variations or Excalidraw's toolbar code. That way the branches merge without conflicts.
-- Try one: add `?toolbar=<slug>` to the app's URL. With more than one variation, a switcher pill shows at the bottom, and `[` and `]` switch too. `?lab=0` hides the pill.
+- In the dev server, add `?toolbar=<slug>` to try a variation directly. Add `?lab=1` to show the switcher pill when more than one variation exists; `[` and `]` switch while the pill is enabled. Production and preview use only the default toolbar, without version controls.
 - Check each variation at 1280 by 800 and at 1440 by 900. It should fit without wrapping and not cover the canvas, the welcome screen's hints or the lab pill.
 - The default is one line in `src/workshop/default-toolbar.ts`.
 - If a variation crashes, the app shows Excalidraw's toolbar instead and logs the error in the console.

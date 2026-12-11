@@ -46,9 +46,9 @@ const repeatableTools = new Set<ToolbarProps["activeTool"]>([
 
 const pinnedNoteIcon = createIcon(
   <>
-    <path d="M6 4h12a2 2 0 0 1 2 2v9l-5 5H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" />
-    <path d="M14 20v-4a2 2 0 0 1 2-2h4" />
-    <path d="M9.5 7.5h5M10.5 7.5v2.75L9 11.75h6l-1.5-1.5V7.5M12 11.75V15" />
+    <path d="M4.5 2.5h15a2 2 0 0 1 2 2v11l-6 6h-11a2 2 0 0 1-2-2v-15a2 2 0 0 1 2-2Z" />
+    <path d="M15.5 21.5v-4a2 2 0 0 1 2-2h4" />
+    <path d="M8.5 6.5h7M10 6.5v3.75L8 12.5h8l-2-2.25V6.5M12 12.5V17" />
   </>,
   {
     width: 24,
