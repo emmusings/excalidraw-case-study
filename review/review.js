@@ -270,7 +270,9 @@
       content.appendChild(pick);
     }
     content.appendChild(renderVideo(data.video));
-    content.appendChild(renderVariations(data, variations));
+    if (variations.length || !data.video) {
+      content.appendChild(renderVariations(data, variations));
+    }
     content.appendChild(renderPr(data.pr));
   }
 

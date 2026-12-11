@@ -1,9 +1,19 @@
 {
-  "title": "",
-  "summary": "",
+  "title": "Repeat Draw in Excalidraw",
+  "summary": "Sketch a simple review flow without reselecting Rectangle. Add a pinned note and find Insert Image directly on the toolbar.",
   "favorite": "",
   "variations": [],
-  "video": null,
-  "pr": null,
-  "updated": ""
+  "video": {
+    "src": "demo.mp4",
+    "captions": "demo.vtt",
+    "poster": "demo.jpg",
+    "title": "Repeat Draw: sketch a review flow"
+  },
+  "pr": {
+    "url": "https://github.com/emmusings/excalidraw-case-study/pull/1",
+    "title": "Release the Repeat Draw toolbar",
+    "number": 1,
+    "status": "merged"
+  },
+  "updated": "2026-12-10"
 }
